@@ -2,8 +2,10 @@
 A Python debugging tutor that gives **hints, not answers** — built for PromptWars x Vantix AI (Education track).
 
 ## Hint Ladder (enforced on the server)
-1. **Nudge** – a question, nothing given away  2. **Locate** – the line and concept
-3. **Approach** – how to fix, no finished code  4. **Solution** – the fix
+1. **Nudge** – a question, nothing given away
+2. **Locate** – the line and concept
+3. **Approach** – how to fix, no finished code
+4. **Solution** – the fix
 
 ## Features
 - Rule-based detector using Python's `ast` — student code is **parsed, never executed**
